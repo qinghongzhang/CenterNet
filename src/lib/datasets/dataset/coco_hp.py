@@ -21,7 +21,7 @@ class COCOHP(data.Dataset):
   flip_idx = [[0, 3], [1, 2]]
   def __init__(self, opt, split):
     super(COCOHP, self).__init__()
-    self.edges = [[0, 1], [2, 3]]
+    self.edges = [[0, 1], [2, 3], [3, 0]]
     
     self.acc_idxs = [1, 2, 3, 4]
     self.data_dir = os.path.join(opt.data_dir, 'coco')
